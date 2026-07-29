@@ -1,0 +1,28 @@
+# ============================================================
+# Reconocimiento de Especies Animales con YOLOv8
+# Proyecto Final - Inteligencia Artificial
+# ============================================================
+
+# YOLO y computer vision
+ultralytics>=8.2.0
+opencv-python>=4.9.0
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Manipulación de datos
+numpy>=1.24.0
+pandas>=2.0.0
+Pillow>=10.0.0
+
+# Visualización
+matplotlib>=3.7.0
+seaborn>=0.13.0
+
+# Interfaz gráfica
+gradio>=4.0.0
+
+# Utilidades
+tqdm>=4.66.0
+pyyaml>=6.0
+requests>=2.31.0
+scikit-learn>=1.3.0
