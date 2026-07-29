@@ -1,0 +1,22 @@
+names:
+  0: persona
+  1: bicicleta
+  2: auto
+  3: moto
+  4: bus
+  5: camion
+  6: semaforo
+  7: señal_pare
+  8: taxi
+  9: ambulancia
+  10: patrulla
+  11: camion_bomberos
+  12: moto_lineal
+  13: ciclista
+  14: peaton
+  15: conductor
+nc: 16
+path: D:\ESPE\6to Semestre\Inteligencia Artificial\Exámen Final\Deteccion_Trafico_Urbano\data
+test: images/test
+train: images/train
+val: images/val
